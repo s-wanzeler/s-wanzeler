@@ -72,7 +72,7 @@ Sou apaixonado por entender como sistemas se comunicam, como dados são protegid
 
 <div align="center">
 
-<a href="https://github.com/s-wanzeler"><img src="https://github-readme-activity-graph.vercel.app/graph?username=s-wanzeler&bg_color=0B0F0D&color=7CFFB2&line=43D17A&point=E8FFF0&area_color=145A43&area=true&hide_border=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Gráfico de atividade do GitHub" /></a>
+<a href="https://github.com/s-wanzeler"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=s-wanzeler&theme=github_dark" alt="Resumo animado da atividade no GitHub" /></a>
 
 ![Visitantes do perfil](https://komarev.com/ghpvc/?username=s-wanzeler&label=VISITANTES&color=145A43&style=for-the-badge)
 
@@ -92,14 +92,6 @@ Aqui você encontrará estudos, scripts e experiências relacionadas a:
 
 ## 📌 Projetos em destaque
 
-Adicione aqui seus repositórios reais quando quiser destacá-los:
-
-```md
-### 🔎 [nome-do-projeto](https://github.com/s-wanzeler/nome-do-projeto)
-Descrição curta do problema resolvido e das tecnologias utilizadas.
-
-![Python](https://img.shields.io/badge/Python-0B3D2E?style=flat-square&logo=python&logoColor=7CFFB2)
-```
 
 ## 🤝 Vamos conectar?
 
