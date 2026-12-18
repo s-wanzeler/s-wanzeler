@@ -62,13 +62,20 @@ Sou apaixonado por entender como sistemas se comunicam, como dados são protegid
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=s-wanzeler&show_icons=true&hide_border=true&bg_color=0B0F0D&title_color=7CFFB2&icon_color=43D17A&text_color=C8D8CE&ring_color=43D17A&include_all_commits=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-wanzeler&layout=compact&hide_border=true&bg_color=0B0F0D&title_color=7CFFB2&text_color=C8D8CE&langs_count=6" alt="Top languages" />
+| 📈 Atividade | 🧠 Linguagens | 🔥 Sequência |
+|:---:|:---:|:---:|
+| <a href="https://github.com/s-wanzeler"><img height="165" src="https://github-readme-stats.vercel.app/api?username=s-wanzeler&show_icons=true&hide_border=true&bg_color=0B0F0D&title_color=7CFFB2&icon_color=43D17A&text_color=C8D8CE&ring_color=43D17A&include_all_commits=true" alt="Estatísticas do GitHub" /></a> | <a href="https://github.com/s-wanzeler"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-wanzeler&layout=compact&hide_border=true&bg_color=0B0F0D&title_color=7CFFB2&text_color=C8D8CE&langs_count=6" alt="Linguagens mais usadas" /></a> | <a href="https://github.com/s-wanzeler"><img height="165" src="https://streak-stats.demolab.com?user=s-wanzeler&hide_border=true&background=0B0F0D&ring=43D17A&fire=7CFFB2&currStreakLabel=7CFFB2&sideLabels=C8D8CE&dates=82998D&currStreakNum=E8FFF0&sideNums=E8FFF0" alt="Sequência de contribuições" /></a> |
 
 </div>
 
+### 🌱 Ritmo de contribuições
+
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=s-wanzeler&hide_border=true&background=0B0F0D&ring=43D17A&fire=7CFFB2&currStreakLabel=7CFFB2&sideLabels=C8D8CE&dates=82998D&currStreakNum=E8FFF0&sideNums=E8FFF0" alt="GitHub streak" />
+
+<a href="https://github.com/s-wanzeler"><img src="https://github-readme-activity-graph.vercel.app/graph?username=s-wanzeler&bg_color=0B0F0D&color=7CFFB2&line=43D17A&point=E8FFF0&area_color=145A43&area=true&hide_border=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Gráfico de atividade do GitHub" /></a>
+
+![Visitantes do perfil](https://komarev.com/ghpvc/?username=s-wanzeler&label=VISITANTES&color=145A43&style=for-the-badge)
+
 </div>
 
 ## 🧪 Laboratório
