@@ -1,115 +1,107 @@
+<div align="center">
 
+# `silas-wanzeler` 🛡️
 
-```
- ╔══════════════════════════════════════════════════════════════╗
- ║  ██████╗  ██████╗  ██████╗ ████████╗  █████╗  ██████╗ ██╗   ║
- ║  ██╔══██╗██╔═══██╗██╔═══██╗╚══██╔══╝ ██╔══██╗██╔════╝ ██║   ║
- ║  ██████╔╝██║   ██║██║   ██║   ██║    ███████║██║  ███╗██║   ║
- ║  ██╔═══╝ ██║   ██║██║   ██║   ██║    ██╔══██║██║   ██║██║   ║
- ║  ██║     ╚██████╔╝╚██████╔╝   ██║    ██║  ██║╚██████╔╝███████╗
- ║  ╚═╝      ╚═════╝  ╚═════╝    ╚═╝    ╚═╝  ╚═╝ ╚═════╝ ╚══════╝
- ║                                                               ║
- ║  🔐 Cybersecurity  •  🌐 Networks  •  🗄️ Databases           ║
- ╚══════════════════════════════════════════════════════════════╝
-```
+### Cybersecurity • Network Analysis • Databases
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B3D2E?style=for-the-badge&logo=linkedin&logoColor=7CFFB2)](https://www.linkedin.com/in/silas-wanzeler-9a457012a/)
+[![GitHub](https://img.shields.io/badge/GitHub-0B0F0D?style=for-the-badge&logo=github&logoColor=7CFFB2)](https://github.com/s-wanzeler)
+[![Profile views](https://komarev.com/ghpvc/?username=s-wanzeler&style=for-the-badge&color=145A43&label=PROFILE+VIEWS)](https://github.com/s-wanzeler)
 
-## 🔎 About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B3D2E,145A43,1F7A55&height=130&section=header&text=SECURE%20BY%20DESIGN&fontColor=E8FFF0&fontSize=28&fontAlignY=55" alt="Secure by design" />
 
-- 🎓 Computer Science student (or professional - adjust as needed)
-- 🛡️ Passionate about **cybersecurity**, **network analysis** and **data**
-- 🔍 Learning and practicing with **Wireshark**, **Nmap** and **Python**
-- 🐧 Linux enthusiast — terminal is my second home
-- 💾 Building secure and efficient data solutions
+</div>
 
----
+> Explorando a interseção entre **segurança**, **redes** e **dados** — um laboratório por vez.
 
-## 🛠️ Tech Stack
+## `whoami`
 
-### 🔐 Cybersecurity & Networking
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1673A4?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4B9D5B?style=for-the-badge&logo=nmap&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### 🐧 Systems & DevOps
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=s-wanzeler&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=00FF41&title_color=00FF41&text_color=AAAAAA" alt="GitHub Stats" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=s-wanzeler&theme=tokyonight&hide_border=true&background=0D1117&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak" />
-</p>
-
----
-
-## 📂 Featured Projects
-
-> *(Add your projects here — example below)*
-
-### 🔒 [Network-Scanner](https://github.com/s-wanzeler/network-scanner)
-> Python script for network exploration and port scanning
-
-```python
-# Example of what your projects look like
-import nmap
-
-scanner = nmap.PortScanner()
-scanner.scan('192.168.1.0/24', '22,80,443')
+```text
+silas@lab:~$ whoami
+security-minded learner
+silas@lab:~$ focus --list
+[+] network visibility
+[+] defensive security
+[+] database fundamentals
+[+] Linux and automation
 ```
 
-![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4B9D5B?style=flat-square&logo=nmap&logoColor=white)
+Sou apaixonado por entender como sistemas se comunicam, como dados são protegidos e como ferramentas simples podem revelar problemas antes que eles se tornem incidentes.
 
----
+## 🧭 Áreas de interesse
 
-### 🗄️ [Database-Security-Tools](https://github.com/s-wanzeler/database-security-tools)
-> SQL injection detection and database auditing utilities
+| Área | O que exploro |
+| --- | --- |
+| 🔐 **Cibersegurança** | análise, hardening, reconhecimento responsável e boas práticas defensivas |
+| 🌐 **Redes** | tráfego, serviços, portas, protocolos e troubleshooting |
+| 🗄️ **Banco de dados** | SQL, organização, consultas e segurança de dados |
+| 🐧 **Linux** | terminal, automação e administração de ambientes |
 
-![SQL](https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
+## 🧰 Ferramentas e tecnologias
 
----
+<div align="center">
 
-## 📫 Connect with me
+### Linguagem & automação
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="52" alt="Python" /></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" width="52" alt="Bash" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="52" alt="Git" /></a>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/silas-wanzeler-9a457012a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:silvaswanzeler@email.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://tryhackme.com/p/s.wanzeler">
-    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-  </a>
-</p>
+### Segurança & redes
+<a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" height="32" alt="Wireshark" /></a>
+<a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-145A43?style=for-the-badge&logoColor=white" height="32" alt="Nmap" /></a>
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="52" alt="Linux" /></a>
 
----
+### Dados
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="52" alt="MySQL" /></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="52" alt="PostgreSQL" /></a>
+<a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" width="52" alt="SQLite" /></a>
 
+</div>
+
+## 📊 GitHub em números
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=s-wanzeler&show_icons=true&hide_border=true&bg_color=0B0F0D&title_color=7CFFB2&icon_color=43D17A&text_color=C8D8CE&ring_color=43D17A&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-wanzeler&layout=compact&hide_border=true&bg_color=0B0F0D&title_color=7CFFB2&text_color=C8D8CE&langs_count=6" alt="Top languages" />
+
+</div>
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=s-wanzeler&hide_border=true&background=0B0F0D&ring=43D17A&fire=7CFFB2&currStreakLabel=7CFFB2&sideLabels=C8D8CE&dates=82998D&currStreakNum=E8FFF0&sideNums=E8FFF0" alt="GitHub streak" />
+</div>
+
+## 🧪 Laboratório
+
+Aqui você encontrará estudos, scripts e experiências relacionadas a:
+
+- captura e leitura de tráfego de rede;
+- descoberta de serviços em ambientes autorizados;
+- automação de tarefas com Python;
+- consultas e práticas com SQL;
+- administração e segurança em Linux.
+
+> **Nota:** todo conteúdo de segurança é destinado a ambientes próprios, laboratórios e testes autorizados.
+
+## 📌 Projetos em destaque
+
+Adicione aqui seus repositórios reais quando quiser destacá-los:
+
+```md
+### 🔎 [nome-do-projeto](https://github.com/s-wanzeler/nome-do-projeto)
+Descrição curta do problema resolvido e das tecnologias utilizadas.
+
+![Python](https://img.shields.io/badge/Python-0B3D2E?style=flat-square&logo=python&logoColor=7CFFB2)
 ```
- ╔═══════════════════════════════════════════════════════╗
- ║  "The quieter you become, the more you can hear."      ║
- ║                                 — Ram Dass             ║
- ╚═══════════════════════════════════════════════════════╝
-```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Thanks%20for%20visiting-00FF41?style=for-the-badge&logo=terminal&logoColor=black" alt="Thanks" />
-</p>
+## 🤝 Vamos conectar?
+
+Se você gosta de segurança defensiva, redes, Linux ou dados, será um prazer trocar conhecimento.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Conecte--se_no_LinkedIn-0B3D2E?style=for-the-badge&logo=linkedin&logoColor=7CFFB2)](https://www.linkedin.com/in/silas-wanzeler-9a457012a/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F7A55,145A43,0B3D2E&height=100&section=footer" alt="Footer" />
+
+</div>
